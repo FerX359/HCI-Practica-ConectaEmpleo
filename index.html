@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Estudiantes | Conecta Empleo</title>
+  <link rel="stylesheet" href="./estilos.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="cabecera">
+    <div class="contenedor barra"><strong class="logo">Conecta Empleo</strong>
+      <nav aria-label="Navegación principal">
+        <a aria-current="page" href="./index.html">Estudiantes</a>
+        <a href="./profesionales.html">Profesionales</a>
+        <a href="./cambio-sector.html">Cambio de sector</a>
+      </nav>
+    </div>
+  </header>
+  <main class="contenedor" id="contenido">
+    <p class="etiqueta">Segmento 1 · Estudiantes y recién egresados</p>
+    <h1>Encuentra tu primer empleo</h1>
+    <p class="intro">Busca oportunidades según tus intereses y comprueba los requisitos antes de postular.</p>
+    <section class="tarjeta" aria-labelledby="titulo-busqueda">
+      <h2 id="titulo-busqueda">Buscar oportunidades</h2>
+      <form id="busqueda" class="formulario">
+        <label for="palabra">Puesto o palabra clave</label>
+        <input id="palabra" name="palabra" placeholder="Ej. practicante de software">
+        <label for="experiencia">Experiencia</label>
+        <select id="experiencia" name="experiencia"><option>Sin experiencia</option><option>Prácticas</option><option>Hasta 1 año</option></select>
+        <button type="submit">Buscar</button>
+      </form>
+    </section>
+    <section class="tarjeta" aria-labelledby="titulo-oferta">
+      <h2 id="titulo-oferta">Oferta destacada: Practicante de Software</h2>
+      <p>Lima · Híbrido · Requisitos: HTML, CSS, trabajo en equipo.</p>
+      <div class="acciones"><button type="button" data-message="Cumples 3 de 4 requisitos de esta oferta simulada.">Ver requisitos</button><button type="button" class="secundario" data-message="Oferta guardada (simulación).">Guardar oferta</button></div>
+    </section>
+    <section class="tarjeta ia" aria-labelledby="titulo-ia">
+      <h2 id="titulo-ia">Recomendación asistida (simulada)</h2>
+      <p>Ejemplo educativo: una sugerencia que el usuario puede revisar y rechazar.</p>
+      <button type="button" data-message="Sugerencia simulada: Practicante de Software. Motivo: coincide con HTML y CSS. Tú decides si postular.">Ver sugerencia</button>
+      <button type="button" class="texto" data-message="Preferencias editables: experiencia, ubicación y tipo de puesto.">Editar preferencias</button>
+    </section>
+    <p id="estado" class="estado" role="status" aria-live="polite">Selecciona una acción para ver el resultado.</p>
+  </main>
+  <footer class="pie contenedor">Prototipo académico de demostración · No envía postulaciones reales.</footer>
+</body>
+</html>

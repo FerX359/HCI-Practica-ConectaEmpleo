@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profesionales | Conecta Empleo</title>
+  <link rel="stylesheet" href="./estilos.css"><script src="./script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="cabecera"><div class="contenedor barra"><strong class="logo">Conecta Empleo</strong><nav aria-label="Navegación principal"><a href="./index.html">Estudiantes</a><a aria-current="page" href="./profesionales.html">Profesionales</a><a href="./cambio-sector.html">Cambio de sector</a></nav></div></header>
+  <main class="contenedor" id="contenido">
+    <p class="etiqueta">Segmento 2 · Profesionales con experiencia</p>
+    <h1>Compara ofertas y decide mejor</h1>
+    <p class="intro">Revisa diferencias importantes sin volver a registrar todos tus datos.</p>
+    <section class="tarjeta" aria-labelledby="titulo-comparador">
+      <h2 id="titulo-comparador">Comparar dos oportunidades</h2>
+      <div class="tabla-scroll"><table><caption>Valores de ejemplo, no ofertas reales</caption><thead><tr><th scope="col">Criterio</th><th scope="col">Oferta A</th><th scope="col">Oferta B</th></tr></thead><tbody><tr><th scope="row">Salario</th><td>S/ 4,500</td><td>S/ 5,000</td></tr><tr><th scope="row">Modalidad</th><td>Remoto</td><td>Híbrido</td></tr><tr><th scope="row">Beneficios</th><td>Seguro</td><td>Seguro y bonos</td></tr></tbody></table></div>
+      <button type="button" data-message="Comparación simulada: B ofrece mayor salario; A permite trabajar completamente remoto.">Resumir diferencias</button>
+    </section>
+    <section class="tarjeta" aria-labelledby="titulo-perfil"><h2 id="titulo-perfil">Mi perfil profesional</h2><p>Perfil de demostración: experiencia, habilidades y CV.</p><button type="button" class="secundario" data-message="Puedes editar tu perfil antes de postular. No se han guardado datos reales.">Editar mi perfil</button></section>
+    <section class="tarjeta ia" aria-labelledby="titulo-ia"><h2 id="titulo-ia">Comparador asistido (IA simulada)</h2><p>La comparación es orientativa: verifica siempre la información de cada oferta.</p><button type="button" data-message="Sugerencia simulada: elige según tu prioridad entre salario y modalidad. La decisión es tuya.">Ver recomendación</button><button type="button" class="texto" data-message="Prioridades editables: salario, ubicación, modalidad y beneficios.">Cambiar prioridades</button></section>
+    <p id="estado" class="estado" role="status" aria-live="polite">Selecciona una acción para ver el resultado.</p>
+  </main>
+  <footer class="pie contenedor">Prototipo académico de demostración · Sin procesos de selección reales.</footer>
+</body>
+</html>

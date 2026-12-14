@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cambio de sector | Conecta Empleo</title>
+  <link rel="stylesheet" href="./estilos.css"><script src="./script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="cabecera"><div class="contenedor barra"><strong class="logo">Conecta Empleo</strong><nav aria-label="Navegación principal"><a href="./index.html">Estudiantes</a><a href="./profesionales.html">Profesionales</a><a aria-current="page" href="./cambio-sector.html">Cambio de sector</a></nav></div></header>
+  <main class="contenedor" id="contenido">
+    <p class="etiqueta">Segmento 3 · Personas que desean cambiar de sector</p>
+    <h1>Descubre una nueva trayectoria</h1>
+    <p class="intro">Explora habilidades transferibles y capacitaciones para considerar otro sector.</p>
+    <section class="tarjeta" aria-labelledby="titulo-habilidades"><h2 id="titulo-habilidades">Mis habilidades</h2><label for="habilidades">Habilidades que deseas destacar</label><input id="habilidades" value="Excel, comunicación, organización"><button type="button" data-action="trayectoria">Explorar opciones</button></section>
+    <section class="tarjeta ia" aria-labelledby="titulo-ia"><h2 id="titulo-ia">Trayectoria sugerida (IA simulada)</h2><p><strong>Analista de datos</strong> · Ejemplo de salida de un recomendador, sin conexión a una IA real.</p><p>Posibles competencias por aprender: SQL y visualización de datos.</p><button type="button" data-message="Explicación simulada: el rol utiliza organización de información y análisis con herramientas como Excel. Verifica requisitos antes de decidir.">¿Por qué esta sugerencia?</button><button type="button" class="texto" data-message="Puedes modificar las habilidades del campo superior y explorar otra vez.">Editar criterios</button></section>
+    <section class="tarjeta" id="cursos" aria-labelledby="titulo-cursos"><h2 id="titulo-cursos">Capacitación sugerida</h2><ul><li>Introducción a SQL</li><li>Fundamentos de visualización de datos</li></ul><button type="button" class="secundario" data-message="Ruta formativa simulada: inicia con SQL básico y sigue con visualización.">Ver ruta</button></section>
+    <p id="estado" class="estado" role="status" aria-live="polite">Selecciona una acción para ver el resultado.</p>
+  </main>
+  <footer class="pie contenedor">Prototipo académico de demostración · No ofrece recomendaciones profesionales reales.</footer>
+</body>
+</html>
